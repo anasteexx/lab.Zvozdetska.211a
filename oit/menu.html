@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Bubble Tea Bar</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Rubik+Bubbles&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/menu.css">
+
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Bubble Tea Bar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+          <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+          <li class="nav-item"><a class="nav-link" href="survey.html">Survey</a></li>
+          <li class="nav-item">
+            <button class="btn btn-primary signin-btn" data-bs-toggle="modal" data-bs-target="#loginModal">Sign In</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="mt-5 text-center">
+    <h1 class="margins">Menu</h1>
+  </header>
+
+  <main class="container mt-4">
+    <section id="menu">
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="card h-100">
+            <img src="images/IMG_0609.png" class="card-img-top" alt="Classic Bubble Tea">
+            <div class="card-body">
+              <h5 class="card-title">Classic Milk Tea</h5>
+              <p class="card-text">Black tea with milk and tapioka pearls.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="images/IMG_0607.png" class="card-img-top" alt="Matcha Tea">
+            <div class="card-body">
+              <h5 class="card-title">Matcha Latte</h5>
+              <p class="card-text">Japanese green tea matcha with milk.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="images/IMG_0606.png" class="card-img-top" alt="Strawberry Tea">
+            <div class="card-body">
+              <h5 class="card-title">Strawberry Bubble Tea</h5>
+              <p class="card-text">Fruit tea with strawberry syrup and pearls.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="images/IMG_0611.png" class="card-img-top" alt="Mango Tea">
+            <div class="card-body">
+              <h5 class="card-title">Mango Bubble Tea</h5>
+              <p class="card-text">Juicy mango with soft tapioka balls.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="images/IMG_0610.png" class="card-img-top" alt="Taro Tea">
+            <div class="card-body">
+              <h5 class="card-title">Taro Milk Tea</h5>
+              <p class="card-text">Soft purple tea with taro root - sweet and aromatic.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <img src="images/IMG_0605.png" class="card-img-top" alt="Peach Tea">
+            <div class="card-body">
+              <h5 class="card-title">Peach Fruit Tea</h5>
+              <p class="card-text">Refreshing tea with peach and ice.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="loginModalLabel">Sign In</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email address</label>
+              <input type="email" class="form-control" id="email" placeholder="name@example.com">
+            </div>
+            <div class="mb-3">
+              <label for="password" class="form-label">Password</label>
+              <input type="password" class="form-control" id="password" placeholder="Password">
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Sign In</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button id="backToTop" class="btn btn-secondary">↑ Top</button>
+
+  <footer class="text-center mt-4">
+    <p>© 2025 Bubble Tea Bar. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+ 
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      backToTop.style.display = window.scrollY > 200 ? 'block' : 'none';
+    });
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+
+</body>
+</html>

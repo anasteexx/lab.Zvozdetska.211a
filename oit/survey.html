@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey - Bubble Tea Bar</title>
+  <link rel="stylesheet" href="css/survey.css">
+</head>
+<body>
+
+  <div id="top"></div>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="news.html">News</a></li>
+        <li class="has-submenu">
+          <a href="#">More ▼</a>
+          <ul class="submenu">
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    <h1>Survey</h1>
+  </header>
+
+  <a href="#top" class="btn-up">▲</a>
+
+  <main>
+
+    <section class="hover-image-block">
+      <div class="image-wrapper">
+        <img src="images/IMG_0605.png" alt="Bubble Tea">
+        <p class="hover-text">Best Bubble Tea in Town</p>
+      </div>
+    </section>
+
+    <section id="survey">
+      <h2>Your Favorite Bubble Tea</h2>
+      <form>
+        <label>Username:</label>
+        <input type="text" required placeholder="Your username">
+
+        <label>Email:</label>
+        <input type="email" required placeholder="example@gmail.com">
+
+        <label>Favourite Flavor:</label>
+        <select>
+          <option value="classic">Classic Milk Tea</option>
+          <option value="matcha">Matcha Latte</option>
+          <option value="strawberry">Strawberry Bubble Tea</option>
+          <option value="mango">Mango Bubble Tea</option>
+          <option value="taro">Taro Milk Tea</option>
+          <option value="peach">Peach Fruit Tea</option>
+        </select>
+
+        <fieldset>
+          <legend>Do you drink tea with milk?</legend>
+          <label><input type="radio" name="milk" value="yes"> Yes</label>
+          <label><input type="radio" name="milk" value="no"> No</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Choose your toppings:</legend>
+          <label><input type="checkbox" value="pearls"> Tapioka pearls</label>
+          <label><input type="checkbox" value="jelly"> Jelly</label>
+          <label><input type="checkbox" value="popping"> Popping Boba</label>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Clear</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Bubble Tea Bar. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
